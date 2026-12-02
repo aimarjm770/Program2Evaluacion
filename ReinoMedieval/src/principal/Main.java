@@ -42,9 +42,14 @@ public class Main {
 
 				personajeAL.add(new Campesino ("campesino"+ contador, 5, 55, "hoz", 20));
 			}
+			
+			personajeAL.remove(1);
+			
 			for(int contador=0; contador<personajeAL.size();contador++) {
-
-				personajeAL.get(contador).presentarse();
+				
+				if(personajeAL.get(contador)!=null) {
+					
+				}
 			}
 		
 		Personaje[] personajes= new Personaje [3];
