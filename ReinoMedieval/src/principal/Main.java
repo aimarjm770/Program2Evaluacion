@@ -44,6 +44,7 @@ public class Main {
 			}
 			
 			personajeAL.remove(1);
+			personajeAL.re
 			
 			for(int contador=0; contador<personajeAL.size();contador++) {
 				
